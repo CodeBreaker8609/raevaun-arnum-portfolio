@@ -3,7 +3,7 @@
 A modern, responsive web developer portfolio built with HTML, CSS, and JavaScript. This project highlights my work, skills, and creative approach to building clean, user-focused web experiences.
 
 ## 🚀 Live Site
-https://codebreaker8609.github.io/raevaun-portfolio/
+https://codebreaker8609.github.io/raevaun-arnum-portfolio/
 
 ## 🧠 About This Project
 
